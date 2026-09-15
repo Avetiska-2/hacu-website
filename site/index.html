@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101214" />
+    <meta
+      name="description"
+      content="HACU — Hide And Catch Us. A multiplayer hide-and-seek game in development. Step into a world of hidden roles, moving shadows, and broken trust."
+    />
+    <title>HACU — Hide And Catch Us</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23101214'/%3E%3Ctext x='20' y='30' text-anchor='middle' font-family='Arial' font-weight='900' font-size='29' fill='%23ff5b45'%3EH%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#game">Skip to content</a>
+    <header class="header">
+      <a class="brand" href="#top" aria-label="HACU home"
+        ><span class="brand-mark"
+          ><img src="./assets/hacu-logo.png" alt="" /></span
+        ><span>HACU<span class="brand-sub">HIDE AND CATCH US</span></span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="#game">The game</a><a href="#world">Behind the shadows</a
+        ><a href="#development">Development <span class="nav-dot"></span></a>
+      </nav>
+      <a class="nav-cta" href="#development">IN THE MAKING <span>↗</span></a>
+    </header>
+    <main>
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="cross">+</span> HIDE AND CATCH US
+            <span class="short-rule"></span> AN INDIE GAME
+          </div>
+          <h1 id="hero-title">
+            STAY<br /><span class="outline">UNSEEN.</span>
+          </h1>
+          <p>A game of trust.<br />A moment to disappear.</p>
+          <a class="button primary" href="#game"
+            ><span>ENTER THE SHADOWS</span
+            ><span class="button-arrow">↗</span></a
+          >
+        </div>
+        <div class="hero-bottom">
+          <span>HIDE. ADAPT. OUTSMART.</span
+          ><a href="#game" class="scroll-link"
+            >SCROLL TO DISCOVER <span>↓</span></a
+          ><span class="hero-caption">HACU / ATMOSPHERE CONCEPT</span>
+        </div>
+      </section>
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>HIDE AND CATCH US</span><b>✳</b><span>TRUST IS A RISK</span
+          ><b>✳</b><span>STAY UNSEEN</span><b>✳</b
+          ><span>HIDE AND CATCH US</span><b>✳</b><span>TRUST IS A RISK</span
+          ><b>✳</b><span>STAY UNSEEN</span><b>✳</b>
+        </div>
+      </div>
+      <section class="intro" id="game" aria-labelledby="game-title">
+        <div class="section-top">
+          <span class="eyebrow">01 / THE GAME</span
+          ><span class="micro">NOT EVERYONE IS ON YOUR SIDE.</span>
+        </div>
+        <div class="intro-grid">
+          <h2 class="reveal" id="game-title">
+            Out of sight.<br /><span>Never out<br />of reach.</span>
+          </h2>
+          <div class="intro-copy reveal">
+            <span class="section-kicker"
+              >A FAMILIAR GAME.<br />AN UNCOMFORTABLE TWIST.</span
+            >
+            <p>Hide-and-seek. But you don’t know whom to trust.</p>
+            <p>
+              HACU is a multiplayer game in development where staying hidden is
+              only half the plan. Objectives draw you out. A missed deadline
+              gives you away. And someone is looking for you.
+            </p>
+            <span class="text-note">The idea behind the chase ↓</span>
+          </div>
+        </div>
+        <div class="mechanics">
+          <article class="mechanic reveal">
+            <div class="mechanic-top">
+              <span>01 — HIDE</span><span class="mechanic-symbol">⊹</span>
+            </div>
+            <h3>
+              Disappear<br />
+              into the familiar.
+            </h3>
+            <p>
+              Find your hiding place. Watch the room. Make your next move count.
+            </p>
+          </article>
+          <article class="mechanic reveal">
+            <div class="mechanic-top">
+              <span>02 — RISK</span><span class="mechanic-symbol">↗</span>
+            </div>
+            <h3>
+              Safety has<br />
+              a time limit.
+            </h3>
+            <p>
+              Timed objectives pull you out of cover. Miss your moment, and your
+              position is revealed.
+            </p>
+          </article>
+          <article class="mechanic reveal">
+            <div class="mechanic-top">
+              <span>03 — CATCH</span><span class="mechanic-symbol">⌖</span>
+            </div>
+            <h3>
+              Someone knows<br />
+              you’re here.
+            </h3>
+            <p>
+              A hidden seeker. A ticking clock. Stay one step ahead until the
+              round is over.
+            </p>
+          </article>
+        </div>
+        <p class="concept-note">
+          Planned gameplay · Details will evolve through playtesting.
+        </p>
+      </section>
+      <section class="world" id="world" aria-labelledby="world-title">
+        <div class="world-image reveal" data-tilt>
+          <img
+            src="./assets/character.png"
+            alt="HACU character concept: a small hooded figure with glowing cyan eyes and red accents"
+            width="1200"
+            height="1200"
+            loading="lazy"
+          />
+          <div class="frame-corner top-left"></div>
+          <div class="frame-corner bottom-right"></div>
+          <span class="image-label">SUBJECT_01<br />CHARACTER DEVELOPMENT</span
+          ><span class="image-badge">LOOKS INNOCENT.<br />PROBABLY ISN’T.</span>
+        </div>
+        <div class="world-copy">
+          <span class="eyebrow">02 / BEHIND THE SHADOWS</span>
+          <h2 class="reveal" id="world-title">
+            A little quiet.<br />A little <span class="red-text">suspect.</span>
+          </h2>
+          <p class="reveal">
+            A small figure. An unreadable face. Just enough personality to make
+            you look twice.
+          </p>
+          <p class="reveal">
+            Meet the character taking shape at the heart of HACU. Deep blues,
+            flashes of red, and two eyes you might notice a second too late.
+          </p>
+          <div
+            class="color-signature reveal"
+            aria-label="HACU colors: night blue, electric blue, signal red"
+          >
+            <i></i><i></i><i></i
+            ><span>MADE TO HIDE.<br />DESIGNED TO STAND OUT.</span>
+          </div>
+        </div>
+      </section>
+      <section class="inside" aria-labelledby="inside-title">
+        <div class="section-top">
+          <span class="eyebrow">A GLIMPSE INSIDE</span
+          ><span class="micro">FROM THE ACTUAL PROJECT</span>
+        </div>
+        <div class="inside-heading">
+          <h2 class="reveal" id="inside-title">
+            Even the menu<br />has <span>a secret.</span>
+          </h2>
+          <p>
+            Moving shadows. Playful details.<br />The world starts before the
+            first round.
+          </p>
+        </div>
+        <div class="video-frame reveal">
+          <video
+            id="menu-video"
+            controls
+            playsinline
+            preload="metadata"
+            poster="./assets/menu.png"
+            aria-label="HACU animated menu development preview"
+          >
+            <source src="./assets/menu-motion.mp4" type="video/mp4" />
+            Your browser does not support embedded video.
+            <a href="./assets/menu-motion.mp4">Watch the menu preview</a
+            >.</video
+          ><button
+            class="video-play"
+            type="button"
+            aria-label="Play the HACU menu preview"
+          >
+            <span class="play-icon">▶</span
+            ><span
+              >WATCH THE MENU PREVIEW<small>IN-DEVELOPMENT FOOTAGE</small></span
+            >
+          </button>
+        </div>
+        <div class="video-caption">
+          <span>HACU / MENU IN MOTION</span
+          ><span>MENU PREVIEW · NOT GAMEPLAY FOOTAGE</span>
+        </div>
+      </section>
+      <section
+        class="development"
+        id="development"
+        aria-labelledby="development-title"
+      >
+        <div class="development-intro">
+          <span class="eyebrow">03 / IN THE MAKING</span>
+          <h2 class="reveal" id="development-title">
+            Good games<br />start with<br /><span class="red-text"
+              >a good chase.</span
+            >
+          </h2>
+          <p>
+            HACU is in early development.<br />One idea, built a little further
+            each day.
+          </p>
+          <span class="dev-stamp">WORK IN PROGRESS <span>↗</span></span>
+        </div>
+        <div class="development-list">
+          <article class="development-row reveal">
+            <span class="row-number">01</span>
+            <div>
+              <span class="status-label">TAKING SHAPE</span>
+              <h3>Finding its identity</h3>
+              <p>
+                The character, the menu, and the little details that make HACU
+                feel like HACU.
+              </p>
+            </div>
+          </article>
+          <article class="development-row reveal">
+            <span class="row-number">02</span>
+            <div>
+              <span class="status-label muted">THE NEXT CHAPTER</span>
+              <h3>Building the chase</h3>
+              <p>
+                Movement, hiding places, timed objectives, and a complete round
+                of hide-and-seek.
+              </p>
+            </div>
+          </article>
+          <article class="development-row reveal">
+            <span class="row-number">03</span>
+            <div>
+              <span class="status-label muted">ON THE HORIZON</span>
+              <h3>Bringing friends together</h3>
+              <p>
+                Connected players, shared suspense, and playtests that help
+                shape what comes next.
+              </p>
+            </div>
+          </article>
+          <p class="release-note">
+            The chase isn’t open yet. A public demo and release date will come
+            later.
+          </p>
+        </div>
+      </section>
+      <section class="end-section" aria-label="See you in the shadows">
+        <p>YOU CAN HIDE.</p>
+        <h2>We’ll be seeing you.</h2>
+        <a href="#top" class="back-top">BACK TO THE SHADOWS <span>↑</span></a>
+        <div class="end-wordmark" aria-hidden="true">HACU<span>↗</span></div>
+      </section>
+    </main>
+    <footer class="footer">
+      <span>© <span id="year">2026</span> HACU — Hide And Catch Us</span
+      ><span>AN INDEPENDENT GAME IN DEVELOPMENT</span
+      ><button type="button" class="motion-toggle" aria-pressed="false">
+        PAUSE MOTION <span>Ⅱ</span>
+      </button>
+    </footer>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
