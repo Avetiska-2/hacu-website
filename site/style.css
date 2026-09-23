@@ -687,7 +687,7 @@ h3 {
 .video-frame video {
   width: 100%;
   display: block;
-  aspect-ratio: 3024/1506;
+  aspect-ratio: 16/9;
   object-fit: contain;
 }
 .video-play {
@@ -842,6 +842,30 @@ h3 {
   letter-spacing: 1.3px;
   border-bottom: 1px solid #10121466;
   padding: 8px 0;
+}
+.contact-link {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 30px auto 22px;
+}
+.contact-label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+.contact-address {
+  font-size: clamp(16px, 2.6vw, 28px);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+.contact-link:hover .contact-address {
+  text-decoration-thickness: 2px;
 }
 .back-top span {
   font-size: 20px;

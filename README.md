@@ -18,7 +18,7 @@ Open <http://localhost:8000>. You can also serve `site/` with any static web ser
 - `site/index.html` — content and structure.
 - `site/style.css` — layout, responsive styles, animations, and logo treatment.
 - `site/script.js` — motion preference, reveal effects, parallax, and video controls.
-- `site/assets/` — artwork and menu recording; see [asset terms](ASSETS.md).
+- `site/assets/` — artwork and 40-second trailer; see [asset terms](ASSETS.md).
 
 All asset paths are relative, so the site works on a GitHub Pages project URL
 and when hosted at the root of a custom domain. The only external page resources

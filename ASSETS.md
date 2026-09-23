@@ -9,8 +9,8 @@ granted by this repository. Contact the repository owner before reusing them.
 | ----------------- | -------------------------------------------------------------------------------------------- |
 | `hacu-logo.png`   | Original HACU branding supplied with the game project.                                       |
 | `character.png`   | Character development render from the HACU art source.                                       |
-| `menu.png`        | Screenshot of the HACU development menu.                                                     |
-| `menu-motion.mp4` | Recording of the animated HACU development menu.                                             |
+| `hacu-trailer-poster.jpg` | Still from the supplied HACU trailer at 00:18.                                        |
+| `hacu-trailer.mp4` | Web version of the supplied HACU — Final 40s v2 trailer; full 40 seconds, 1080p, original audio. |
 | `warehouse.png`   | AI-generated atmosphere concept using the HACU character as reference; not gameplay footage. |
 
 This repository publishes the website, not the Unity game source code.

@@ -70,7 +70,7 @@ character.addEventListener("pointerleave", () => {
   character.style.setProperty("--tilt-y", "0deg");
   character.style.setProperty("--tilt-x", "0deg");
 });
-const video = document.querySelector("#menu-video");
+const video = document.querySelector("#trailer-video");
 const videoButton = document.querySelector(".video-play");
 videoButton.addEventListener("click", async () => {
   try {
@@ -95,8 +95,8 @@ video.addEventListener(
     const message = document.createElement("p");
     message.className = "release-note";
     const link = document.createElement("a");
-    link.href = "./assets/menu-motion.mp4";
-    link.textContent = "Open the menu preview";
+    link.href = "./assets/hacu-trailer.mp4";
+    link.textContent = "Open the HACU trailer";
     message.append("The embedded preview could not load. ", link);
     video.parentElement.append(message);
   },
