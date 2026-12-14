@@ -2,6 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; connect-src 'none'; worker-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; style-src-attr 'none'; img-src 'self'; font-src 'self'; media-src 'self'; require-trusted-types-for 'script'; trusted-types 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#101214" />
     <meta
@@ -9,18 +14,8 @@
       content="HACU — Hide And Catch Us. A multiplayer hide-and-seek game in development. Step into a world of hidden roles, moving shadows, and broken trust."
     />
     <title>HACU — Hide And Catch Us</title>
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23101214'/%3E%3Ctext x='20' y='30' text-anchor='middle' font-family='Arial' font-weight='900' font-size='29' fill='%23ff5b45'%3EH%3C/text%3E%3C/svg%3E"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="stylesheet" href="./style.css?v=afecf0737cab" integrity="sha384-r+zwc3yr4FKqu8yNguEnxyArDfGzejRtfc58lzs6oZU2TtIqkFCKMy5UGkINcUlJ" />
   </head>
   <body>
     <a class="skip" href="#game">Skip to content</a>
@@ -291,6 +286,6 @@
         PAUSE MOTION <span>Ⅱ</span>
       </button>
     </footer>
-    <script src="./script.js" defer></script>
+    <script src="./script.js?v=c432b797ac7d" integrity="sha384-xDK3l6x9MoEsPrQg6QgntByBdpXocusmLGFnJTy/abiceZ3YabhaVExFxLiFSuSY" defer></script>
   </body>
 </html>

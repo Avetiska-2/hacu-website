@@ -1,7 +1,6 @@
 # HACU — Hide And Catch Us
 
-The standalone, animated website for HACU. Plain HTML, CSS, and JavaScript:
-no build step, backend, ChatGPT account, or OpenAI API key is required to run it.
+The HACU website runs on a static web server with plain HTML, CSS and JavaScript.
 
 ## Local preview
 
@@ -21,8 +20,27 @@ Open <http://localhost:8000>. You can also serve `site/` with any static web ser
 - `site/assets/` — artwork and 40-second trailer; see [asset terms](ASSETS.md).
 
 All asset paths are relative, so the site works on a GitHub Pages project URL
-and when hosted at the root of a custom domain. The only external page resources
-are Google Fonts; fallback fonts work if the font service is unavailable.
+and at the root of a custom domain. The site serves its fonts, images, video,
+styles and script from the same origin.
+
+### Check changes before publishing
+
+Run the following from the repository root. After reviewing a JavaScript or CSS
+edit, use the first command to refresh the digest and URL of each changed file.
+Commit the updated HTML together with the edited files.
+
+```sh
+python3 tools/check_site.py --refresh-integrity
+python3 -I tools/check_site.py
+node --check site/script.js
+```
+
+The workflow runs the last two checks without rewriting files. Add new public
+assets to the allowlist in `tools/check_site.py` when you intentionally ship them.
+Keep private files outside `site/`. The browser policy lives near the start of
+`index.html`. It limits resource loading and disallows inline code. Asset hashes
+detect unexpected changes to individual files. Protect repository write access
+because an editor with write access can also change the policy and hashes.
 
 ## Publish with GitHub Pages
 
@@ -31,9 +49,11 @@ are Google Fonts; fallback fonts work if the font service is unavailable.
 3. Push to `main`, or run **Deploy website** from the **Actions** tab.
 4. Open the URL reported by the successful `github-pages` deployment.
 
-The workflow uploads only `site/`. Updates to `main` publish automatically.
-No repository secrets are needed. Repository permissions for Pages and Actions
-must allow the workflow to run.
+Pull requests run checks with read-only repository access. A successful run
+on `main` can upload `site/`. A separate job deploys the resulting artifact with
+Pages and OIDC permissions. Restrict the `github-pages` environment to `main`
+and require the **Verify website** check in the branch rules. Review pinned
+action updates before changing their commit IDs.
 
 Official setup: [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 

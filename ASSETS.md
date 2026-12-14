@@ -13,6 +13,11 @@ granted by this repository. Contact the repository owner before reusing them.
 | `hacu-trailer.mp4` | Web version of the supplied HACU — Final 40s v2 trailer; full 40 seconds, 1080p, original audio. |
 | `warehouse.png`   | AI-generated atmosphere concept using the HACU character as reference; not gameplay footage. |
 
-This repository publishes the website, not the Unity game source code.
-Google Fonts supplies Barlow Condensed and DM Sans through its stylesheet API;
-font files are not redistributed here. System fonts remain available as fallbacks.
+The Unity game source code is maintained separately.
+
+
+The unmodified Latin WOFF2 files for [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed)
+and [DM Sans](https://fonts.google.com/specimen/DM+Sans) come from Google Fonts.
+The files are served locally under the SIL Open Font License 1.1.
+See the [Barlow license](site/assets/fonts/barlowcondensed-OFL.txt) and
+[DM Sans license](site/assets/fonts/dmsans-OFL.txt). The favicon is the original HACU icon.

@@ -6,9 +6,10 @@ function setMotion(value) {
   document.body.classList.toggle("motion-paused", paused);
   document.body.classList.toggle("js-motion", !paused);
   motionToggle.setAttribute("aria-pressed", String(paused));
-  motionToggle.innerHTML = paused
-    ? "RESUME MOTION <span>▷</span>"
-    : "PAUSE MOTION <span>Ⅱ</span>";
+  const icon = document.createElement("span");
+  icon.setAttribute("aria-hidden", "true");
+  icon.textContent = paused ? "▷" : "Ⅱ";
+  motionToggle.replaceChildren(paused ? "RESUME MOTION " : "PAUSE MOTION ", icon);
 }
 setMotion(paused);
 motionToggle.addEventListener("click", () => setMotion(!paused));

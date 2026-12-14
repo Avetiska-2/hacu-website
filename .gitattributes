@@ -1,0 +1,3 @@
+# The HTML integrity digests cover exact file bytes across development and CI.
+site/script.js text eol=lf
+site/style.css text eol=lf
